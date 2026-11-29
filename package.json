@@ -1,7 +1,7 @@
 {
   "name": "dsh-gptlike-notreally",
   "version": "1.0.0",
-  "description": "甩锅模式：AI 的每一句判断后面都必须紧跟「当然这不代表」并复述前面的判断。",
+  "description": "甩锅模式：AI 的每句判断后必跟「当然这不代表」复述，每句提问后必跟「当然这不代表我要问」复述。",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "./index.js",
